@@ -1,0 +1,44 @@
+<!-- Setp 1: type the commen below: -->
+ 
+
+npm install react-router-dom
+<!-- ......................................... -->
+
+<!-- Step 2: Go To main.jsx -->
+
+ Import { BrowserRouter } from 'react-router-dom';
+
+        <StrictMode>
+        <BrowserRouter>
+         <App />
+        </BrowserRouter
+        </StrictMode>
+<!-- ........................................ -->
+
+<!-- - Step 3: Go to App.jsx -->
+
+
+Improt  RootLayout form './components/Layout/RootLayout'
+import (Routes, Route } from 'react-router-dom'
+
+    <Routes>
+        <Route path="/" element-(<RootLayout />}>
+        <Route index element {<Home />} />
+        <Route path-"about" element-{<About />} />
+        <Route path-"*" element-(<Error />} />
+        </Route>
+    </Routes>
+
+
+   <!-- Step 4: Go To main.jsx -->
+  <!-- Components>Layout>RootLayout.jsx akti file  -->
+
+       import Header from './Header'
+       import { Outlet } from 'react-router-dom'
+       import Footer from './Footer'
+             <Header/>
+             <Outlet/>
+             <Footer />
+             <!-- agolo bosayte hobe -->
+           
+
